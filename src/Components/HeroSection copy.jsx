@@ -1,0 +1,48 @@
+import HeroVideo from "../assets/HeroVideo.mp4";
+import France from "../assets/France.png";
+
+const HeroSection = () => {
+  return (
+    <section className="relative flex-1 md:min-h-screen flex flex-col items-center justify-center overflow-hidden">
+      <div
+        className="absolute z-10 h-full w-full top-0 left-0"
+        style={{
+          //   background: "#fff",
+          //   opacity: 0.1,
+          background:
+            "linear-gradient(180deg, #00000029 5%, #FFFFFF9D 100.65%)",
+        }}
+      />
+      <video
+        src={HeroVideo}
+        autoPlay
+        loop
+        muted
+        // playsInline
+        className="hero-video min-w-[995.55px] md:min-w-[1920px] min-h-[560px] md:min-h-[1080px] absolute top-0 z-0"
+        style={{
+          objectFit: "cover",
+        }}
+      />
+
+      <div className="hero-content flex justify-center w-full z-10 absolute bottom-0">
+        <div className="flex flex-col items-center gap-4 w-[661px] ">
+          <h1 className="sticky top-0 text-primary md:text-[27.22px] md:font-[400] md:leading-[41.19px] text-center font-tartuffo">
+            the french tototte
+          </h1>
+
+          <img
+            src={France}
+            alt="France Flag"
+            className="object-fit rounded-xl z-10 relative w-[full] h-[full] transition-opacity duration-1000 ease-in-out cursor-pointer"
+          />
+          <p className="font-tartuffo text-primary font-normal text-[80px] leading-[80px] text-center text-light/70 mt-2 ">
+            pour ceux qui osent être différents
+          </p>
+        </div>
+      </div>
+    </section>
+  );
+};
+
+export default HeroSection;
