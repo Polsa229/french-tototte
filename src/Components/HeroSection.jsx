@@ -3,6 +3,7 @@ import France from "../assets/France.png";
 import { useNavigate } from "react-router-dom";
 import { scrollToSection } from "../functions/scrollingFunctions";
 import { motion, useAnimation } from "framer-motion";
+import SectionEndButton from "./SectionEndButton";
 
 const HeroSection = () => {
   const navigate = useNavigate();
@@ -50,17 +51,7 @@ const HeroSection = () => {
       </div>
       <div className="w-full flex flex-col justify-center items-center gap-4 ">
 
-      {/* <SectionEndButton navigate={navigate} /> */}
-              
-              <button
-          onClick={() => SectionEndButton(navigate, "/", "bento")}
-          className="mix-blend-darken px-6 py-4 gap-2
-                 text-center text-[15px] leading-[41.19px] font-[500] font-[Gustavo] border-0
-                 hover:border-b hover:border-b-primary 
-                 transition-transform duration-[900ms] ease-in-out"
-        >
-          découvrir
-        </button>
+            <SectionEndButton navigate={navigate} />
         
         <div
           className=""
